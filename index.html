@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Rehman Nazir - Modern Portfolio</title>
+        <link rel="stylesheet" href="style.css" />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+            rel="stylesheet"
+        />
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+        />
+    </head>
+    <body class="dark-mode">
+        <button id="menu-toggle" class="menu-toggle-btn">
+            <i class="fas fa-bars"></i>
+        </button>
+
+        <nav class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <img
+                    src="https://placehold.co/150"
+                    alt="Profile"
+                    class="sidebar-profile-img"
+                />
+                <h2>Rehman Nazir</h2>
+                <p>Web Developer</p>
+            </div>
+
+            <ul class="nav-menu">
+                <li>
+                    <a href="#about" class="nav-link"
+                        ><i class="fas fa-user"></i> About</a
+                    >
+                </li>
+                <li>
+                    <a href="#skills" class="nav-link"
+                        ><i class="fas fa-code"></i> Skills</a
+                    >
+                </li>
+                <li>
+                    <a href="#projects" class="nav-link"
+                        ><i class="fas fa-project-diagram"></i> Projects</a
+                    >
+                </li>
+                <li>
+                    <a href="#contact" class="nav-link"
+                        ><i class="fas fa-envelope"></i> Contact</a
+                    >
+                </li>
+            </ul>
+
+            <button id="theme-toggle" class="theme-toggle-btn">
+                <i class="fas fa-sun"></i>
+            </button>
+        </nav>
+
+        <main class="main-content">
+            <section id="about" class="section hero-section">
+                <div class="container">
+                    <h1>Welcome to My Portfolio</h1>
+                    <p class="subtitle">
+                        I design and build beautiful, responsive, and modern web
+                        applications.
+                    </p>
+                    <a href="#projects" class="btn">View My Work</a>
+                </div>
+            </section>
+
+            <section id="skills" class="section">
+                <div class="container">
+                    <h2>Technical Skills</h2>
+                    <div class="skills-grid">
+                        <div class="skill-card">HTML5</div>
+                        <div class="skill-card">CSS3</div>
+                        <div class="skill-card">JavaScript (ES6+)</div>
+                        <div class="skill-card">React</div>
+                        <div class="skill-card">Node.js</div>
+                        <div class="skill-card">Git & GitHub</div>
+                        <div class="skill-card">Tailwind CSS</div>
+                        <div class="skill-card">Figma</div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="projects" class="section">
+                <div class="container">
+                    <h2>My Projects</h2>
+                    <div class="projects-grid">
+                        <div class="project-card">
+                            <h3>Project One</h3>
+                            <p>
+                                A description of the project, highlighting the
+                                key features and technologies used.
+                            </p>
+                            <a href="#" class="btn-link"
+                                >View Project <i class="fas fa-arrow-right"></i
+                            ></a>
+                        </div>
+                        <div class="project-card">
+                            <h3>Project Two</h3>
+                            <p>
+                                A description of the project, highlighting the
+                                key features and technologies used.
+                            </p>
+                            <a href="#" class="btn-link"
+                                >View Project <i class="fas fa-arrow-right"></i
+                            ></a>
+                        </div>
+                        <div class="project-card">
+                            <h3>Project Three</h3>
+                            <p>
+                                A description of the project, highlighting the
+                                key features and technologies used.
+                            </p>
+                            <a href="#" class="btn-link"
+                                >View Project <i class="fas fa-arrow-right"></i
+                            ></a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="contact" class="section">
+                <div class="container">
+                    <h2>Get In Touch</h2>
+                    <form class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input
+                                type="text"
+                                id="name"
+                                name="name"
+                                placeholder="Your Name"
+                                required
+                            />
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                placeholder="Your Email"
+                                required
+                            />
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea
+                                id="message"
+                                name="message"
+                                rows="5"
+                                placeholder="Your Message"
+                                required
+                            ></textarea>
+                        </div>
+                        <button type="submit" class="btn">Submit</button>
+                    </form>
+                </div>
+            </section>
+
+            <footer class="footer">
+                <p>
+                    &copy; 2024 Rehman Nazir. Built with HTML, CSS, and
+                    JavaScript.
+                </p>
+            </footer>
+        </main>
+
+        <script src="script.js"></script>
+    </body>
+</html>
